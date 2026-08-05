@@ -1,25 +1,13 @@
-# Sosyal Medya ve Ödeme Sistemi Veritabanı Projesi
+# PaySystem
 
-Bu proje, İzmir Bakırçay Üniversitesi Bilgisayar Mühendisliği Bölümü Veritabanı Dersi final ödevi kapsamında geliştirilmiştir.
+İzmir Bakırçay Üniversitesi Bilgisayar Mühendisliği Bölümü Veritabanı Dersi final projesi.
 
-## 🎯 Projenin Amacı
-Sosyal medya (LinkedIn benzeri) ve iş ilanı platformlarını, detaylı bir ödeme/abonelik sistemi ile birleştiren bütünleşik bir veritabanı tasarlamak ve gerçekleştirmektir.
+Sosyal medya ve iş ilanı platformlarını ortak bir ödeme/abonelik sistemiyle birleştiren bir PostgreSQL veritabanı tasarımı. Kullanıcı, ilan, başvuru, abonelik, ödeme ve kupon süreçlerini kapsayan tablolar, trigger'lar ve örnek verileri içerir.
 
-## 🛠️ Kullanılan Teknolojiler ve Yöntemler
-* **Modelleme:** Genişletilmiş Varlık-İlişki Modeli (EER)
-* **Tasarım:** 3NF Normalizasyon
-* **Veritabanı Dili:** SQL (MySQL / PostgreSQL - hangisini kullanacaksan buraya yaz)
-* **İleri Seviye Özellikler:**
-    * Stored Procedures
-    * Triggers
-    * Views
-    * Complex Joins & Subqueries
+## İçerik
 
-## 📂 Proje Yapısı
-* `/SQL`: Tablo oluşturma, veri ekleme ve sorgu dosyaları.
-* `/Diagrams`: EER diyagramı ve şema tasarımları.
-* `/Docs`: Proje raporu ve analiz dokümanları.
+- `sosyalmedyaproje.sql` — tablo tanımları, ilişkiler, trigger'lar ve örnek veriler
 
-## 👥 Grup Üyeleri
-* [Senin Adın]
-* [Varsa Arkadaşının Adı]# PaySystem
+## Yöntem
+
+EER modelleme ile tasarlanıp 3NF'e normalize edildi. Stored procedure, trigger, view ve iç içe sorgular kullanıldı.
